@@ -1,0 +1,17 @@
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/test/KafkaTest.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/dto/Message.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/handler/AbstractKafkaListener.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/handler/DefaultListener.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/handler/ApiLogListener.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/factory/LogHandlerFactory.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/serializer/MessageSerializer.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/service/KafkaProducerService.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/handler/SystemLogListener.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/service/KafkaConsumerService.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/dto/ApiLog.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/serializer/MessageDeserializer.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/dto/SystemLog.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/handler/LogHandler.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/config/KafkaConfig.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/App.java
+/Users/kaerking/Documents/trae_projects/kafka-demo/src/main/java/com/example/consumer/BatchKafkaConsumer.java
